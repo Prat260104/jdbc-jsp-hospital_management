@@ -1,0 +1,27 @@
+# Ignore database credentials
+db.properties
+
+# Build / generated
+/target/
+/generated-sources/
+
+# IDEs and editors
+.idea/
+*.iml
+.classpath
+.project
+/.settings/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / runtime files
+*.log
+*.ser
+
+# Environment files
+.env
+.env.local
+
